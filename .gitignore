@@ -1,0 +1,36 @@
+# Local environment and runtime artifacts
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.sqlite*
+*.db
+*.log
+*.pem
+*.key
+*.pfx
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+build/
+private/
+Private/
+Input/
+Output/
+uploads/
+PilotSessions/
+haven_progress_jobs/
+cache/
+manual-cache/
+test-tmp/
+
+# Private deployment configuration
+paths.psd1
+staging/
+Haven-v2-Private/

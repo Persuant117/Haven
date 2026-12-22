@@ -1,0 +1,26 @@
+# Documentation-only configuration; addresses are RFC 5737 examples.
+{
+    admin off
+    storage file_system "C:/HavenExample/tls-storage"
+    auto_https disable_redirects
+    skip_install_trust
+
+    servers {
+        protocols h1 h2
+    }
+}
+
+https://192.0.2.10:8443 {
+    bind 192.0.2.10
+    tls internal
+
+    @iphone remote_ip 192.0.2.20
+
+    handle @iphone {
+        reverse_proxy 127.0.0.1:3000
+    }
+
+    handle {
+        respond "Access denied" 403
+    }
+}

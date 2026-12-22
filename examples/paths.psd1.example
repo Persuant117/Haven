@@ -1,0 +1,20 @@
+# Illustrative paths only; not a working deployment configuration.
+@{
+    PrivateRoot = 'C:\HavenExample\Haven-v2-Private'
+    Comfy = 'C:\HavenExample\ComfyUI_windows_portable'
+    # Set after provisioning. Empty continues to use the original code tree.
+    ComfyCode = 'C:\HavenExample\Haven-v2-Private\comfy-code'
+    ComfyExtraModelConfigs = @('C:\HavenExample\ComfyUI_windows_portable\ComfyUI\extra_model_paths.yaml')
+    ComfyRestPackage = 'ComfyUI_Rest_API\rest_api'
+    Swap = 'C:\HavenExample\Haven\llama-swap\llama-swap.exe'
+    Models = 'C:\HavenExample\Storage\Models\ComfyUI'
+    FastModels = 'C:\HavenExample\FastModels'
+    WebUIVenv = 'C:\HavenExample\OpenWebUI\venv-0.14.0'
+    PowerShell = 'C:\HavenExample\PowerShell7\PowerShell-7.7.1-win-x64\pwsh.exe'
+    Caddy = 'C:\HavenExample\Caddy'
+    CaddyStorage = 'C:\HavenExample\tls-storage'
+    Zonos = 'C:\HavenExample\Zonos3\servers\ggml'
+    MobileHost = '192.0.2.10'
+    MobileClient = '192.0.2.20'
+    NativeProgress = $true
+}

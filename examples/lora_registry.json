@@ -1,0 +1,16 @@
+{
+  "loras": [
+    {
+      "name": "Example style",
+      "filename": "example-style.safetensors",
+      "workflows": [
+        "h3_image_generation",
+        "h3_image_editing"
+      ],
+      "default_strength": 0.8,
+      "trigger_words": [],
+      "description": "Illustrative adapter entry; not a bundled model.",
+      "quality_notes": "Synthetic documentation example, not benchmarked."
+    }
+  ]
+}
